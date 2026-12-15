@@ -32,7 +32,7 @@ A parancs lefuttatja a Checkstyle ellenőrzést és a teszteket, elkészíti a J
 **2. A játék indítása:**
 
 ```bash
-java -Dfile.encoding=UTF-8 -jar target/rush-hour-game-1.0-SNAPSHOT-jar-with-dependencies.jar
+java -jar target\rush-hour-game-1.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 
 A `-Dfile.encoding=UTF-8` paraméter az UTF-8 karakterkódolás használatát állítja be, így a magyar ékezetes karakterek megfelelően jelennek meg.
